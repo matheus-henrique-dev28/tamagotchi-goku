@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamagotchi Goku - Padrões de Projeto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <div class="status-board">
+            <h2>Goku <span id="humor-display">(Base)</span></h2>
+            <p class="strategy-tag">Modo de Treino: <span id="modo-treino-display">Normal (+25 Ki)</span></p>
+            
+            <p>Vida: <span id="vida-valor">100</span>%</p>
+            <div class="progress-bar-container"><div id="barra-vida" style="width: 100%;"></div></div>
+
+            <p>Ki (Energia): <span id="ki-valor">0</span>%</p>
+            <div class="progress-bar-container"><div id="barra-ki" style="width: 0%;"></div></div>
+
+            <p>Nível de Raiva (Fúria): <span id="raiva-valor">0</span>%</p>
+            <div class="progress-bar-container"><div id="barra-raiva" style="width: 0%;"></div></div>
+        </div>
+
+        <div class="pet-display">
+            <img id="goku-avatar" src="assets/img/Goku_Base.png" alt="Goku Base">
+        </div>
+
+        <div class="controls">
+            <button id="btn-comer">Comer Semente dos Deuses</button>
+            <button id="btn-treinar">Treinar Ki</button>
+            <button id="btn-mudar-treino" class="btn-secondary">Alternar Treino (Sala do Tempo)</button>
+            <button id="btn-bater">Bater / Apanhar</button>
+            <button id="btn-reiniciar" class="btn-reset">Desejo às Esferas (Reiniciar)</button>
+        </div>
+    </div>
+
+    <audio id="som-transformacao" src="assets/audio/goku-yelling-drip.mp3"></audio>
+    <audio id="som-morte" src="assets/audio/triste-goku.mp3"></audio>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
